@@ -2,6 +2,9 @@
 This is a free software tool to calculate your costs for your next print job! 
 Just load your stl or gcode file directly into the calculator and start calculating!
 
+The calculator will be open source & free for everyone.
+This repository is archived, find the open source version [here](https://github.com/AndreasReitberger/3dPrintCostCalculatorPro)
+
 <img alt="3D Print Cost Calculator" src="https://andreas-reitberger.de/wp-content/uploads/2019/11/3dpcc_en_calc_result_view.png"/>
 
 # Support me
